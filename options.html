@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Tab Screen Recorder Settings</title>
+    <style>
+      :root {
+        color-scheme: light dark;
+        font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      }
+
+      body {
+        margin: 0;
+        padding: 24px;
+        max-width: 680px;
+      }
+
+      h1 {
+        margin: 0 0 20px;
+        font-size: 20px;
+      }
+
+      .row {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 16px;
+        padding: 12px 0;
+        border-bottom: 1px solid rgba(127, 127, 127, 0.25);
+      }
+
+      .label {
+        display: flex;
+        flex-direction: column;
+        gap: 4px;
+      }
+
+      .label strong {
+        font-size: 14px;
+      }
+
+      .label span {
+        font-size: 12px;
+        opacity: 0.8;
+      }
+
+      #cursorSizeValue {
+        min-width: 44px;
+        text-align: right;
+        font-variant-numeric: tabular-nums;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Tab Screen Recorder Settings</h1>
+
+    <div class="row">
+      <div class="label">
+        <strong>Show custom cursor when not recording</strong>
+        <span>Keep the custom cursor visible all the time.</span>
+      </div>
+      <input id="showIdleCursor" type="checkbox" />
+    </div>
+
+    <div class="row">
+      <div class="label">
+        <strong>Cursor size</strong>
+        <span>Adjust the cursor height used by the extension.</span>
+      </div>
+      <div>
+        <input id="cursorSize" type="range" min="16" max="128" step="1" />
+        <span id="cursorSizeValue">64 px</span>
+      </div>
+    </div>
+
+    <script src="options.js"></script>
+  </body>
+</html>

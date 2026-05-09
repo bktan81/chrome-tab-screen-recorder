@@ -1,0 +1,35 @@
+{
+   "action": {
+      "default_title": "Start Recording"
+   },
+   "background": {
+      "service_worker": "background.js",
+      "type": "module"
+   },
+   "content_scripts": [
+      {
+         "matches": [ "<all_urls>" ],
+         "js": [ "cursor-overlay.js" ],
+         "run_at": "document_idle",
+         "all_frames": false
+      }
+   ],
+   "description": "Click once to record the current tab as MP4. Click again to stop and save.",
+   "icons": {
+      "128": "icons/icon-128.png",
+      "16": "icons/icon-16.png",
+      "32": "icons/icon-32.png",
+      "48": "icons/icon-48.png"
+   },
+   "manifest_version": 3,
+   "name": "Tab Screen Recorder",
+   "options_page": "options.html",
+   "permissions": [ "tabCapture", "offscreen", "downloads", "storage", "scripting", "activeTab" ],
+   "version": "1.0.0",
+   "web_accessible_resources": [
+      {
+         "resources": [ "cursors/*" ],
+         "matches": [ "<all_urls>" ]
+      }
+   ]
+}

@@ -1,0 +1,33 @@
+# Dependencies
+node_modules/
+
+# Build / package outputs
+dist/
+build/
+out/
+*.zip
+*.crx
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Environment / local config
+.env
+.env.*
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Python cache (if tooling scripts are used)
+__pycache__/
+*.pyc
+
+# Cursor local project state
+.cursor/
